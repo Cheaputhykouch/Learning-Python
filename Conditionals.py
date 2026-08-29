@@ -1,6 +1,5 @@
-age = 7
-if age >= 18:
-    print("You are an adult.")
-elif age >= 13:
-    print("You are a teenager.")
-
+age = 16
+if 18 <= age < 60:
+    print("Allowed to work")
+else:
+    print("Not allowed to work")
